@@ -1,0 +1,6 @@
+{
+  "name": "Stream Timestamp Marker",
+  "description": "Mark, categorize, and annotate funny, interesting, and weird moments with live timestamps during streams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

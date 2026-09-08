@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sess_welcome_demo",
+    "title": "Welcome to Stream Timestamp Marker (Demo)",
+    "createdAt": "2026-09-08T15:00:00.000Z",
+    "startedAt": "2026-09-08T15:00:00.000Z",
+    "stoppedAt": "2026-09-08T16:30:00.000Z",
+    "isRunning": false,
+    "elapsedSeconds": 5420,
+    "summary": "Sample stream showcasing keyboard hotkeys (F, I, W) for funny, interesting, and weird moments. Add notes anytime during or after your broadcast!",
+    "moments": [
+      {
+        "id": "m_1",
+        "timestampSeconds": 245,
+        "formattedTime": "00:04:05",
+        "type": "funny",
+        "note": "Accidentally fell off the cliff right after bragging about flawless movement",
+        "createdAt": "2026-09-08T15:04:05.000Z"
+      },
+      {
+        "id": "m_2",
+        "timestampSeconds": 890,
+        "formattedTime": "00:14:50",
+        "type": "interesting",
+        "note": "Explained the optimal OBS bitrate setup and audio filter chain",
+        "createdAt": "2026-09-08T15:14:50.000Z"
+      },
+      {
+        "id": "m_3",
+        "timestampSeconds": 2134,
+        "formattedTime": "00:35:34",
+        "type": "weird",
+        "note": "NPC model began spinning rapidly on the ceiling during cutscene",
+        "createdAt": "2026-09-08T15:35:34.000Z"
+      }
+    ]
+  }
+]
